@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_target_label">Pulisci con PrivaPic</string>
+    <string name="home_pick_photos">Scegli foto</string>
+    <string name="home_subtitle">Rimuovi posizione, data e dati del dispositivo nascosti prima di condividere.</string>
+    <string name="inspect_title">Metadati</string>
+    <string name="inspect_before">Prima</string>
+    <string name="inspect_after">Dopo</string>
+    <string name="clean_action">Pulisci</string>
+    <string name="clean_progress">Pulizia %1$d di %2$d…</string>
+    <string name="clean_done">Fatto</string>
+    <string name="action_share">Condividi</string>
+    <string name="action_save">Salva</string>
+    <string name="option_remove_gps">Rimuovi posizione GPS</string>
+    <string name="option_remove_date">Rimuovi data e ora</string>
+    <string name="option_remove_all">Rimuovi tutti i metadati</string>
+    <string name="settings_title">Impostazioni</string>
+    <string name="settings_theme">Tema</string>
+    <string name="pro_title">PrivaPic Pro</string>
+    <string name="pro_buy">Sblocca Pro</string>
+    <string name="pro_features">Pulizia in blocco, supporto video MP4, senza pubblicità.</string>
+    <string name="error_generic">Qualcosa è andato storto.</string>
+</resources>

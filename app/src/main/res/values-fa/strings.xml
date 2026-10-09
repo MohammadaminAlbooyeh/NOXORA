@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_target_label">پاک‌سازی با PrivaPic</string>
+    <string name="home_pick_photos">انتخاب عکس‌ها</string>
+    <string name="home_subtitle">قبل از اشتراک‌گذاری، موقعیت مکانی، تاریخ و اطلاعات دستگاه را حذف کنید.</string>
+    <string name="inspect_title">فراداده</string>
+    <string name="inspect_before">قبل</string>
+    <string name="inspect_after">بعد</string>
+    <string name="clean_action">پاک‌سازی</string>
+    <string name="clean_progress">پاک‌سازی %1$d از %2$d…</string>
+    <string name="clean_done">انجام شد</string>
+    <string name="action_share">اشتراک‌گذاری</string>
+    <string name="action_save">ذخیره</string>
+    <string name="option_remove_gps">حذف موقعیت GPS</string>
+    <string name="option_remove_date">حذف تاریخ و زمان</string>
+    <string name="option_remove_all">حذف همه فراداده‌ها</string>
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_theme">پوسته</string>
+    <string name="pro_title">PrivaPic Pro</string>
+    <string name="pro_buy">فعال‌سازی Pro</string>
+    <string name="pro_features">پاک‌سازی گروهی، پشتیبانی از ویدیو MP4، بدون تبلیغ.</string>
+    <string name="error_generic">مشکلی پیش آمد.</string>
+</resources>

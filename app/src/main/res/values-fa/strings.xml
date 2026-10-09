@@ -20,4 +20,24 @@
     <string name="pro_buy">فعال‌سازی Pro</string>
     <string name="pro_features">پاک‌سازی گروهی، پشتیبانی از ویدیو MP4، بدون تبلیغ.</string>
     <string name="error_generic">مشکلی پیش آمد.</string>
+    <string name="inspect_all_tags">همه تگ‌ها (%1$d)</string>
+    <string name="inspect_will_remove">حذف می‌شود</string>
+    <string name="inspect_will_keep">حفظ می‌شود</string>
+    <string name="inspect_no_metadata">فراداده پنهانی پیدا نشد</string>
+    <string name="label_gps">موقعیت مکانی</string>
+    <string name="label_date">تاریخ و زمان</string>
+    <string name="label_device">دستگاه</string>
+    <string name="label_software">نرم‌افزار</string>
+    <string name="label_orientation">جهت تصویر</string>
+    <string name="theme_system">سیستم</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تاریک</string>
+    <string name="settings_language">زبان</string>
+    <string name="language_system">پیش‌فرض سیستم</string>
+    <string name="settings_save_to_gallery">ذخیره نسخه پاک‌شده در گالری</string>
+    <string name="settings_section_clean">پاک‌سازی</string>
+    <string name="settings_section_appearance">ظاهر</string>
+    <string name="free_limit_title">به محدودیت نسخه رایگان رسیدید</string>
+    <string name="free_limit_message">نسخه رایگان هر بار تا %1$d عکس را پاک می‌کند. فقط %1$d عکس اول نگه داشته شد. برای تعداد نامحدود، پشتیبانی ویدیو و حذف تبلیغ به Pro ارتقا دهید.</string>
+    <string name="free_limit_continue">ادامه با %1$d عکس</string>
 </resources>

@@ -14,6 +14,7 @@ class PrivaPicApp : Application() {
 
     override fun onCreate() {
         super.onCreate()
+        // AppCompat restores persisted locales automatically via AppLocalesMetadataHolderService.
         // UMP consent must be resolved before the Mobile Ads SDK is initialised.
         consentManager.onConsentReady { adManager.initialize(this) }
     }

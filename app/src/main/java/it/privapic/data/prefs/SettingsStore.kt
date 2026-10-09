@@ -18,11 +18,15 @@ private val Context.dataStore: DataStore<Preferences> by preferencesDataStore("s
 
 enum class ThemeMode { SYSTEM, LIGHT, DARK }
 
+/** BCP-47 tag or null for system default. */
+typealias LanguageTag = String?
+
 data class Settings(
     val cleanOptions: CleanOptions = CleanOptions.DEFAULT,
     val theme: ThemeMode = ThemeMode.SYSTEM,
     val isPro: Boolean = false,
     val saveToGallery: Boolean = false,
+    val language: LanguageTag = null,
 )
 
 @Singleton
@@ -40,6 +44,7 @@ class SettingsStore @Inject constructor(@ApplicationContext private val context:
             theme = p[THEME]?.let { runCatching { ThemeMode.valueOf(it) }.getOrNull() } ?: ThemeMode.SYSTEM,
             isPro = p[IS_PRO] ?: false,
             saveToGallery = p[SAVE_TO_GALLERY] ?: false,
+            language = p[LANGUAGE]?.takeIf { it.isNotBlank() },
         )
     }
 
@@ -50,6 +55,7 @@ class SettingsStore @Inject constructor(@ApplicationContext private val context:
 
     suspend fun setTheme(mode: ThemeMode) = context.dataStore.edit { it[THEME] = mode.name }
     suspend fun setPro(value: Boolean) = context.dataStore.edit { it[IS_PRO] = value }
+    suspend fun setLanguage(tag: LanguageTag) = context.dataStore.edit { it[LANGUAGE] = tag ?: "" }
     suspend fun setSaveToGallery(value: Boolean) = context.dataStore.edit { it[SAVE_TO_GALLERY] = value }
 
     private companion object {
@@ -61,5 +67,6 @@ class SettingsStore @Inject constructor(@ApplicationContext private val context:
         val THEME = stringPreferencesKey("theme")
         val IS_PRO = booleanPreferencesKey("is_pro")
         val SAVE_TO_GALLERY = booleanPreferencesKey("save_to_gallery")
+        val LANGUAGE = stringPreferencesKey("language")
     }
 }

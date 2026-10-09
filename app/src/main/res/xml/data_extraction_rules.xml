@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Android never backs up cacheDir (where cleaned copies live). Only DataStore settings are backed up. -->
 <data-extraction-rules>
     <cloud-backup>
-        <exclude domain="cache" path="." />
+        <include domain="file" path="datastore/" />
     </cloud-backup>
     <device-transfer>
-        <exclude domain="cache" path="." />
+        <include domain="file" path="datastore/" />
     </device-transfer>
 </data-extraction-rules>

@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Android never backs up cacheDir (where cleaned copies live). Only DataStore settings are backed up. -->
 <full-backup-content>
-    <exclude domain="cache" path="." />
+    <include domain="file" path="datastore/" />
 </full-backup-content>

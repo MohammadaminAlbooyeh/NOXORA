@@ -19,8 +19,8 @@ class MetadataReader @Inject constructor() {
     private fun readExif(input: InputStream): Metadata {
         val exif = ExifInterface(input)
         val latLong = exif.latLong
-        val raw = TAGS_OF_INTEREST.mapNotNull { tag ->
-            exif.getAttribute(tag)?.let { tag to it }
+        val raw = ALL_KNOWN_TAGS.mapNotNull { tag ->
+            exif.getAttribute(tag)?.takeIf { it.isNotBlank() }?.let { tag to it }
         }.toMap()
         return Metadata(
             gps = latLong?.let { GpsLocation(it[0], it[1], exif.getAltitude(Double.NaN).takeUnless(Double::isNaN)) },
@@ -51,12 +51,10 @@ class MetadataReader @Inject constructor() {
     }
 
     private companion object {
-        val TAGS_OF_INTEREST = listOf(
-            ExifInterface.TAG_MAKE, ExifInterface.TAG_MODEL, ExifInterface.TAG_SOFTWARE,
-            ExifInterface.TAG_DATETIME, ExifInterface.TAG_DATETIME_ORIGINAL, ExifInterface.TAG_DATETIME_DIGITIZED,
-            ExifInterface.TAG_GPS_LATITUDE, ExifInterface.TAG_GPS_LONGITUDE, ExifInterface.TAG_GPS_ALTITUDE,
-            ExifInterface.TAG_ARTIST, ExifInterface.TAG_COPYRIGHT, ExifInterface.TAG_USER_COMMENT,
-            ExifInterface.TAG_IMAGE_DESCRIPTION, ExifInterface.TAG_LENS_MODEL, ExifInterface.TAG_ORIENTATION,
-        )
+        /** Every public TAG_* constant on ExifInterface, resolved once via reflection. */
+        val ALL_KNOWN_TAGS: List<String> = ExifInterface::class.java.fields
+            .filter { it.name.startsWith("TAG_") && it.type == String::class.java }
+            .mapNotNull { runCatching { it.get(null) as String }.getOrNull() }
+            .distinct()
     }
 }

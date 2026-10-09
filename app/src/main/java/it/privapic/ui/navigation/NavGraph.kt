@@ -44,11 +44,12 @@ fun NavGraph(
                 ?.get<ArrayList<Uri>>(KEY_URIS) ?: initialUris
             InspectScreen(
                 uris = uris,
-                onClean = {
-                    navController.currentBackStackEntry?.savedStateHandle?.set(KEY_URIS, ArrayList(uris))
+                onClean = { accepted ->
+                    navController.currentBackStackEntry?.savedStateHandle?.set(KEY_URIS, ArrayList(accepted))
                     navController.navigate(Routes.CLEAN)
                 },
                 onBack = { navController.popBackStack() },
+                onPro = { navController.navigate(Routes.PRO) },
             )
         }
         composable(Routes.CLEAN) {

@@ -20,4 +20,24 @@
     <string name="pro_buy">Sblocca Pro</string>
     <string name="pro_features">Pulizia in blocco, supporto video MP4, senza pubblicità.</string>
     <string name="error_generic">Qualcosa è andato storto.</string>
+    <string name="inspect_all_tags">Tutti i tag (%1$d)</string>
+    <string name="inspect_will_remove">Sarà rimosso</string>
+    <string name="inspect_will_keep">Mantenuto</string>
+    <string name="inspect_no_metadata">Nessun metadato nascosto trovato</string>
+    <string name="label_gps">Posizione</string>
+    <string name="label_date">Data e ora</string>
+    <string name="label_device">Dispositivo</string>
+    <string name="label_software">Software</string>
+    <string name="label_orientation">Orientamento</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Chiaro</string>
+    <string name="theme_dark">Scuro</string>
+    <string name="settings_language">Lingua</string>
+    <string name="language_system">Predefinita di sistema</string>
+    <string name="settings_save_to_gallery">Salva copia pulita in galleria</string>
+    <string name="settings_section_clean">Pulizia</string>
+    <string name="settings_section_appearance">Aspetto</string>
+    <string name="free_limit_title">Limite gratuito raggiunto</string>
+    <string name="free_limit_message">La versione gratuita pulisce fino a %1$d foto alla volta. Sono state mantenute solo le prime %1$d. Passa a Pro per lotti illimitati, supporto video e niente pubblicità.</string>
+    <string name="free_limit_continue">Continua con %1$d</string>
 </resources>

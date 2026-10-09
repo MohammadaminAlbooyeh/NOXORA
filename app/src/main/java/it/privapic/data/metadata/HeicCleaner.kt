@@ -22,6 +22,8 @@ class HeicCleaner @Inject constructor(
 
     override fun supports(mimeType: String) = mimeType == "image/heic" || mimeType == "image/heif"
 
+    override fun outputMimeType(inputMimeType: String) = "image/jpeg"
+
     @RequiresApi(Build.VERSION_CODES.P)
     override fun clean(input: InputStream, output: OutputStream, options: CleanOptions) {
         val tmp = File.createTempFile("heic", null, context.cacheDir)

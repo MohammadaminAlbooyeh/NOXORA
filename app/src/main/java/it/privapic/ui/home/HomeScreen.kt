@@ -29,6 +29,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import it.privapic.R
+import it.privapic.domain.model.Limits
 import it.privapic.ui.components.BannerAd
 import it.privapic.ui.components.PrimaryButton
 
@@ -42,7 +43,7 @@ fun HomeScreen(
 ) {
     val isPro by viewModel.isPro.collectAsState()
     val showAds by viewModel.showAds.collectAsState()
-    val maxItems = if (isPro) 50 else 5
+    val maxItems = if (isPro) Limits.PRO_MAX_ITEMS else Limits.FREE_MAX_ITEMS
 
     val picker = rememberLauncherForActivityResult(
         ActivityResultContracts.PickMultipleVisualMedia(maxItems = maxItems),

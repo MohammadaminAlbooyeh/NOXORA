@@ -1,0 +1,46 @@
+{
+  "name": "noxora",
+  "displayName": "Noxora",
+  "description": "Deep black. Copper warmth. Icy precision. A premium dark color theme and file icon theme for VS Code.",
+  "version": "0.1.0",
+  "publisher": "noxora",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "icon theme",
+    "file icons",
+    "color theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Noxora Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/noxora-dark-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "noxora-icons",
+        "label": "Noxora Icons",
+        "path": "./icons/noxora-icon-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MohammadaminAlbooyeh/noxora.git"
+  },
+  "galleryBanner": {
+    "color": "#080B10",
+    "theme": "dark"
+  }
+}

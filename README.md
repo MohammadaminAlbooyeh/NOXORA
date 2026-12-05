@@ -1,51 +1,99 @@
 # Noxora
 
-> Deep black. Crimson fire. Icy precision.
+> Deep black. Crimson energy. Icy precision.
 
-Noxora is a premium, minimalist dark theme for Visual Studio Code, paired
-with a matching file and folder icon theme. It pairs deep black
-backgrounds with the Crimson Ice syntax palette — crimson, ice blue, lime
-and gold — for a cohesive, professional developer environment.
+A premium deep black theme for Visual Studio Code featuring **Crimson Ice**
+syntax highlighting, **Ice Blue** accents, authentic **Classic Material** file
+icons, and custom **Desert Sand** folder icons.
 
-## Features
+The extension contains two independently selectable parts:
 
-- **Noxora Dark** color theme — deep black backgrounds with Crimson Ice
-  syntax highlighting.
-- **Noxora Light** color theme — warm paper background with the Crimson Ice palette.
-- **Noxora Icons** file icon theme — Desert Sand folder icons and the
-  original Material Icon Theme file icons.
+- **Noxora Dark** — color theme (Noxora's own design)
+- **Noxora Icons** — file icon theme: original Material Icon Theme file icons
+  plus Noxora's own folder icons
+
+It is purely declarative: no code runs, nothing is downloaded, and Material Icon
+Theme does not need to be installed.
+
+## Design
+
+| | |
+|---|---|
+| Backgrounds | Editor `#121212` · Sidebar `#101010` · Activity bar & terminal `#0D0D0D` · Title & status bar `#080B10` · Active tab `#161616` |
+| Syntax (Crimson Ice) | Keywords `#F07178` · Functions `#82CFFF` · Strings `#C3E88D` · Numbers `#FFCB6B` · Types `#89DDFF` · Comments `#808080` · Variables `#E4E4E4` |
+| Accent | Ice Blue `#9AD5F5` |
+| Diagnostics & Git | Error `#E57373` · Warning `#EAC58A` · Info `#9AD5F5` · Success `#8FB996` · Modified `#E09B72` · Added `#B4C795` |
+| Terminal | Copper & Ice ANSI palette |
+| Folders | Desert Sand `#C5B28D`, with muted colors for src, tests, docs, config, … |
+
+Screenshots: _to be captured from a real VS Code window before release._
 
 ## Installation
 
-1. Open the Extensions view in VS Code (`Cmd+Shift+X` / `Ctrl+Shift+X`).
-2. Search for `Noxora`.
-3. Click **Install**.
+From the Marketplace (once published): search for **Noxora**.
 
-Or install from a `.vsix` file:
+From a package:
 
-```
-code --install-extension noxora-x.y.z.vsix
+```sh
+code --install-extension dist/noxora-0.1.1.vsix
 ```
 
-## Usage
+Then run **Preferences: Color Theme → Noxora Dark** and
+**Preferences: File Icon Theme → Noxora Icons**.
 
-- Open the Command Palette and run **Preferences: Color Theme** → select
-  **Noxora Dark**.
-- Open the Command Palette and run **Preferences: File Icon Theme** →
-  select **Noxora Icons**.
+### Recommended font settings
 
-## Screenshots
+Install [JetBrains Mono](https://www.jetbrains.com/lp/mono/), then add:
 
-_Add screenshots here._
+```json
+{
+  "editor.fontFamily": "'JetBrains Mono', Menlo, Monaco, 'Courier New', monospace",
+  "editor.fontSize": 14,
+  "editor.fontWeight": "400",
+  "editor.lineHeight": 24,
+  "editor.letterSpacing": 0.3,
+  "editor.fontLigatures": true
+}
+```
 
-## License
+Noxora never changes your settings.
 
-MIT — see [LICENSE](./LICENSE).
+## Supported files
 
-## Credits
+File icons cover every association of Material Icon Theme 5.41.0: 1,393 file
+extensions, 2,158 file names and 200 language ids, from Python, Rust and Go to
+Docker, Terraform, Kubernetes manifests, package managers, CI configs and
+databases. Sixteen folder categories have their own icon — see
+[docs/ICON_THEME.md](docs/ICON_THEME.md).
+
+## Development
+
+```sh
+make setup      # Python 3.12+ and Node.js required
+make build      # generate + validate + contrast report
+make test
+make package    # dist/noxora-<version>.vsix
+```
+
+See [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
+and [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Known limitations
+
+- Fonts cannot be set by a theme; see the recommended settings above.
+- File icons follow file names, extensions and language ids; VS Code cannot
+  detect frameworks from file contents.
+- A few highlight combinations fall below 4.5:1 contrast; see
+  [docs/ACCESSIBILITY.md](docs/ACCESSIBILITY.md).
+- **Noxora Light** is an automatically derived variant without design review.
+
+## Credits and license
+
+Noxora's color themes and folder icons are released under the MIT License
+([LICENSE](LICENSE)).
 
 File icons and file associations are imported unmodified from
 [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme)
-v5.41.0 (MIT License, see `icons/material/LICENSE.txt`). Folder icons are
-Noxora's own Desert Sand design. Brand logos remain trademarks of their
-respective owners.
+v5.41.0, MIT License, © Material Extensions — see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). They are not Noxora artwork.
+Brand logos remain trademarks of their respective owners.

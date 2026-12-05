@@ -1,0 +1,27 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -e .
+      - name: Validate palettes, themes, SVGs, mappings, checksums and licenses
+        run: python -m noxora_builder validate
+      - name: Contrast report
+        run: python -m noxora_builder check-contrast
+      - uses: actions/upload-artifact@v4
+        with:
+          name: contrast-report
+          path: docs/CONTRAST_REPORT.md

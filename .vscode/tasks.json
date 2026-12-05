@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "noxora: build",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/python -m noxora_builder build",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "noxora: test",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/python -m pytest",
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}

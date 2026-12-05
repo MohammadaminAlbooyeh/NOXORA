@@ -1,0 +1,40 @@
+name: Publish
+
+# Manual only: publishing requires an explicit decision and configured secrets.
+on:
+  workflow_dispatch:
+    inputs:
+      open_vsx:
+        description: "Also publish to Open VSX"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: marketplace
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: python -m pip install -e ".[dev]"
+      - run: npm ci
+      - run: python -m pytest
+      - run: python -m noxora_builder package
+      - name: Publish to VS Code Marketplace
+        env:
+          VSCE_PAT: ${{ secrets.VSCE_PAT }}
+        run: npx vsce publish --packagePath dist/*.vsix
+      - name: Publish to Open VSX
+        if: ${{ inputs.open_vsx }}
+        env:
+          OVSX_PAT: ${{ secrets.OVSX_PAT }}
+        run: npx --yes ovsx@1.4.0 publish dist/*.vsix -p "$OVSX_PAT"

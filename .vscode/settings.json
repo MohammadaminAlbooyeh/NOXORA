@@ -1,6 +1,11 @@
 {
   "workbench.colorTheme": "Noxora Dark",
   "workbench.iconTheme": "noxora-icons",
-  "editor.fontFamily": "'JetBrains Mono', Menlo, monospace",
-  "editor.fontSize": 14
+  "editor.fontFamily": "'JetBrains Mono', Menlo, Monaco, 'Courier New', monospace",
+  "editor.fontSize": 14,
+  "editor.fontWeight": "400",
+  "editor.lineHeight": 24,
+  "editor.letterSpacing": 0.3,
+  "editor.fontLigatures": true,
+  "python.defaultInterpreterPath": ".venv/bin/python"
 }

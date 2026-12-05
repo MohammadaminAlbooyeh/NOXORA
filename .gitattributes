@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Imported upstream artwork: never normalize line endings
+icons/material/*.svg -text
+*.png binary
+*.vsix binary

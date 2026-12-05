@@ -1,0 +1,17 @@
+{
+  "error": "#E57373",
+  "warning": "#EAC58A",
+  "info": "#9AD5F5",
+  "success": "#8FB996",
+  "gitModified": "#E09B72",
+  "gitAdded": "#B4C795",
+  "gitDeleted": "#E57373",
+  "gitUntracked": "#8FB996",
+  "gitRenamed": "#9AD5F5",
+  "gitConflict": "#F08C8C",
+  "gitIgnored": "#5C5C5C",
+  "gitSubmodule": "#C7A0C7",
+  "errorBackground": "#2A1515",
+  "warningBackground": "#2A2215",
+  "infoBackground": "#152229"
+}

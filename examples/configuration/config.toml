@@ -1,0 +1,5 @@
+# Application configuration
+[server]
+name = "noxora"
+port = 5432
+timeout = 3.5

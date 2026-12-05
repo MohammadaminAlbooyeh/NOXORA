@@ -1,0 +1,43 @@
+[project]
+name = "noxora-builder"
+version = "0.1.1"
+description = "Development-time build engine for the Noxora VS Code theme (not shipped in the extension)."
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.11"]
+
+[project.scripts]
+noxora-builder = "noxora_builder.cli:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["package: builds a .vsix with vsce (needs Node.js)"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "SIM"]
+ignore = ["S101", "S603"]
+
+[tool.ruff.format]
+skip-magic-trailing-comma = false
+
+[tool.mypy]
+python_version = "3.12"
+mypy_path = "src"
+packages = ["noxora_builder"]
+strict = true

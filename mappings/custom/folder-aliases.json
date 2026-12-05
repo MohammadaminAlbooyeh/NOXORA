@@ -1,0 +1,18 @@
+{
+  "source": {"label": "SRC", "names": ["src", "source", "sources"]},
+  "services": {"label": "SVC", "names": ["service", "services"]},
+  "api": {"label": "API", "names": ["api", "apis", "routes", "endpoints"]},
+  "tests": {"label": "TST", "names": ["test", "tests", "spec", "specs", "__tests__"]},
+  "docs": {"label": "DOC", "names": ["doc", "docs", "documentation"]},
+  "config": {"label": "CFG", "names": ["config", "configs", "configuration", "settings"]},
+  "database": {"label": "DB", "names": ["db", "database", "databases", "migrations"]},
+  "security": {"label": "SEC", "names": ["security", "auth", "authentication", "certificates", "certs"]},
+  "assets": {"label": "AST", "names": ["assets", "images", "media", "static", "resources"]},
+  "utils": {"label": "UTL", "names": ["utils", "utilities", "helpers", "common"]},
+  "build": {"label": "BLD", "names": ["build", "dist", "target", "out"]},
+  "scripts": {"label": "SH", "names": ["scripts", "bin"]},
+  "docker": {"label": "DKR", "names": ["docker"]},
+  "kubernetes": {"label": "K8S", "names": ["kubernetes", "k8s"]},
+  "terraform": {"label": "TF", "names": ["terraform"]},
+  "github": {"label": "GH", "names": [".github"]}
+}

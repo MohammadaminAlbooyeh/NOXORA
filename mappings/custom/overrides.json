@@ -1,0 +1,6 @@
+{
+  "_comment": "Explicitly approved overrides of upstream Material file associations. Keys: fileExtensions, fileNames, languageIds. Values must be existing Material icon ids.",
+  "fileExtensions": {},
+  "fileNames": {},
+  "languageIds": {}
+}

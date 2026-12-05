@@ -1,0 +1,11 @@
+{
+  "name": "Material Icon Theme",
+  "repository": "https://github.com/material-extensions/vscode-material-icon-theme",
+  "version": "5.41.0",
+  "commit": "fc676cab6b20f7db908c22bebc518a51349bf8e0",
+  "artifact": "https://open-vsx.org/api/PKief/material-icon-theme/5.41.0/file/PKief.material-icon-theme-5.41.0.vsix",
+  "artifact_sha256": "80dde1f393b9be78f372eab9056ade2333c675dee3f48d43d1dbd081236a97d2",
+  "license": "MIT",
+  "asset_manifest": "asset-manifest.json",
+  "checksums": "checksums.json"
+}

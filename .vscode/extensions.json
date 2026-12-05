@@ -1,5 +1,7 @@
 {
   "recommendations": [
-    "connor4312.esbuild-problem-matchers"
+    "charliermarsh.ruff",
+    "ms-python.python",
+    "editorconfig.editorconfig"
   ]
 }

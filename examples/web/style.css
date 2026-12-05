@@ -1,0 +1,11 @@
+:root {
+  --bg: #121212;
+  --accent: #9ad5f5;
+}
+
+body.dark > #app:hover {
+  background: var(--bg);
+  color: var(--accent);
+  font: 14px/24px "JetBrains Mono", monospace;
+  transition: color 0.2s ease-in-out;
+}

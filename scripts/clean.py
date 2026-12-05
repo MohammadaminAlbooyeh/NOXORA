@@ -1,0 +1,11 @@
+#!/usr/bin/env python3
+"""Thin entry point for: python -m noxora_builder clean"""
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+
+from noxora_builder.cli import main  # noqa: E402
+
+sys.exit(main(["clean", *sys.argv[1:]]))

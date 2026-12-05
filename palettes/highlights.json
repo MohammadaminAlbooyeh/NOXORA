@@ -1,0 +1,10 @@
+{
+  "name": "Ice Highlight",
+  "selection": "#294352",
+  "activeLine": "#1C2228",
+  "searchMatch": "#382C19",
+  "bracketMatchBorder": "#9AD5F5",
+  "wordHighlight": "#23353F",
+  "indentGuide": "#343E46",
+  "lineNumber": "#909090"
+}

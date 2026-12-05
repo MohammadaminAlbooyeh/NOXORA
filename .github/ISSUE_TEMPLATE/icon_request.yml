@@ -1,0 +1,13 @@
+name: Icon request
+description: A file or folder shows the wrong icon
+labels: [icons]
+body:
+  - type: input
+    id: file
+    attributes: { label: File or folder name, placeholder: e.g. turbo.json }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected icon
+      description: File icons come unmodified from Material Icon Theme; please check upstream first.

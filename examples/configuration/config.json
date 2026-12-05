@@ -1,0 +1,7 @@
+{
+  "name": "noxora",
+  "port": 5432,
+  "debug": false,
+  "features": ["icons", "themes"],
+  "owner": null
+}

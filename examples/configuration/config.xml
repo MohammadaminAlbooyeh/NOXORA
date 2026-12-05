@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config name="noxora">
+  <server port="5432" debug="false"/>
+</config>

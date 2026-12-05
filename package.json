@@ -1,11 +1,11 @@
 {
   "name": "noxora",
   "displayName": "Noxora",
-  "description": "Deep black. Crimson fire. Icy precision. A premium dark color theme and file icon theme for VS Code.",
+  "description": "A premium deep black theme for Visual Studio Code featuring Crimson Ice syntax highlighting, Ice Blue accents, authentic Classic Material file icons, and custom Desert Sand folder icons.",
   "version": "0.1.1",
   "publisher": "noxora",
   "license": "MIT",
-  "icon": "icon.png",
+  "icon": "assets/branding/marketplace-icon.png",
   "engines": {
     "vscode": "^1.80.0"
   },
@@ -15,9 +15,12 @@
   "keywords": [
     "theme",
     "dark theme",
-    "icon theme",
+    "black theme",
+    "material icons",
     "file icons",
-    "color theme"
+    "icon theme",
+    "crimson ice",
+    "noxora"
   ],
   "contributes": {
     "themes": [
@@ -39,6 +42,12 @@
         "path": "./icons/noxora-icon-theme.json"
       }
     ]
+  },
+  "scripts": {
+    "package": "vsce package --out dist/"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "4.1.1"
   },
   "repository": {
     "type": "git",

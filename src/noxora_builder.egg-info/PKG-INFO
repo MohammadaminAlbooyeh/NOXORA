@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: noxora-builder
+Version: 0.1.1
+Summary: Development-time build engine for the Noxora VS Code theme (not shipped in the extension).
+License: MIT
+Requires-Python: >=3.12
+License-File: LICENSE
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+Requires-Dist: ruff>=0.6; extra == "dev"
+Requires-Dist: mypy>=1.11; extra == "dev"
+Dynamic: license-file

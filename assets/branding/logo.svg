@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="#121212"/>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="47.5" fill="none" stroke="#2A2A2A"/>
+  <!-- painter's palette -->
+  <path d="M128 42C188 42 224 80 224 124C224 162 198 182 172 178C152 175 144 188 150 204C156 220 144 226 126 224C76 220 34 182 34 130C34 80 72 42 128 42Z"
+        fill="#2B3038" stroke="#3A414B" stroke-width="3"/>
+  <!-- thumb hole -->
+  <circle cx="92" cy="176" r="15" fill="#121212" stroke="#3A414B" stroke-width="3"/>
+  <!-- paint (Crimson Ice) -->
+  <circle cx="82" cy="118" r="19" fill="#F07178"/>
+  <circle cx="112" cy="80" r="19" fill="#82CFFF"/>
+  <circle cx="158" cy="76" r="19" fill="#C3E88D"/>
+  <circle cx="190" cy="112" r="19" fill="#FFCB6B"/>
+  <circle cx="140" cy="128" r="15" fill="#89DDFF"/>
+</svg>

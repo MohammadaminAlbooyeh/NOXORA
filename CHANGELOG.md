@@ -2,7 +2,7 @@
 
 All notable changes to the Noxora extension will be documented in this file.
 
-## [0.1.0] - Unreleased
+## [0.1.1] - Unreleased
 
 ### Added
 - Noxora Dark color theme with the Crimson Ice syntax palette (crimson, ice blue, lime, gold, violet on deep black).

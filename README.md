@@ -12,8 +12,8 @@ cohesive, professional developer environment.
 - **Noxora Dark** color theme — deep black backgrounds with Crimson Ice
   syntax highlighting.
 - **Noxora Light** color theme — warm paper background with the Crimson Ice palette.
-- **Noxora Icons** file icon theme — Desert Sand folder icons and native
-  language/framework/tool icons.
+- **Noxora Icons** file icon theme — Desert Sand folder icons and the
+  original Material Icon Theme file icons.
 
 ## Installation
 
@@ -44,4 +44,8 @@ MIT — see [LICENSE](./LICENSE).
 
 ## Credits
 
-Brand logos from [Simple Icons](https://simpleicons.org) (CC0). All trademarks belong to their respective owners.
+File icons and file associations are imported unmodified from
+[Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme)
+v5.41.0 (MIT License, see `icons/material/LICENSE.txt`). Folder icons are
+Noxora's own Desert Sand design. Brand logos remain trademarks of their
+respective owners.

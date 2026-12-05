@@ -41,3 +41,7 @@ _Add screenshots here._
 ## License
 
 MIT — see [LICENSE](./LICENSE).
+
+## Credits
+
+Brand logos from [Simple Icons](https://simpleicons.org) (CC0). All trademarks belong to their respective owners.

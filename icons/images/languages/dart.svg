@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
-  <path d="M6 2.5h8.5l5 5V20a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 20V4A1.5 1.5 0 0 1 6 2.5z" fill="#4097D1" fill-opacity="0.14" stroke="#4097D1" stroke-width="1.2" stroke-linejoin="round"/>
-  <path d="M14.5 2.5v4a1 1 0 0 0 1 1h4" fill="none" stroke="#4097D1" stroke-width="1.2" stroke-linejoin="round"/>
-  <rect x="2" y="12" width="15.5" height="7" rx="1.5" fill="#4097D1"/>
-  <text x="9.75" y="17.4" font-family="JetBrains Mono, Consolas, monospace" font-size="6" font-weight="bold" fill="#121212" text-anchor="middle">Dt</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24"><path transform="translate(2.5 2.5) scale(0.79)" d="M4.105 4.105S9.158 1.58 11.684.316a3.079 3.079 0 0 1 1.481-.315c.766.047 1.677.788 1.677.788L24 9.948v9.789h-4.263V24H9.789l-9-9C.303 14.5 0 13.795 0 13.105c0-.319.18-.818.316-1.105l3.789-7.895zm.679.679v11.787c.002.543.021 1.024.498 1.508L10.204 23h8.533v-4.263L4.784 4.784zm12.055-.678c-.899-.896-1.809-1.78-2.74-2.643-.302-.267-.567-.468-1.07-.462-.37.014-.87.195-.87.195L6.341 4.105l10.498.001z" fill="#E09B72"/></svg>

@@ -28,7 +28,7 @@ jobs:
         run: git diff --exit-code -- themes icons palettes/palette.json
       - name: Package and inspect VSIX
         run: python -m noxora_builder package
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: noxora-vsix
           path: dist/*.vsix

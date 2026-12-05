@@ -21,7 +21,7 @@ jobs:
         run: python -m noxora_builder validate
       - name: Contrast report
         run: python -m noxora_builder check-contrast
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: contrast-report
           path: docs/CONTRAST_REPORT.md

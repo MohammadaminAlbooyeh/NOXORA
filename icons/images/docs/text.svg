@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
-  <rect x="2" y="2" width="20" height="20" rx="4" fill="#5A5A5A"/>
-  <text x="12" y="16" font-family="JetBrains Mono, Consolas, monospace" font-size="7" font-weight="bold" fill="#E0E0E0" text-anchor="middle">TXT</text>
+  <path d="M6 2.5h8.5l5 5V20a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 20V4A1.5 1.5 0 0 1 6 2.5z" fill="#B8AE9E" fill-opacity="0.14" stroke="#B8AE9E" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M14.5 2.5v4a1 1 0 0 0 1 1h4" fill="none" stroke="#B8AE9E" stroke-width="1.2" stroke-linejoin="round"/>
+  <rect x="2" y="12" width="15.5" height="7" rx="1.5" fill="#B8AE9E"/>
+  <text x="9.75" y="17.4" font-family="JetBrains Mono, Consolas, monospace" font-size="5" font-weight="bold" fill="#121212" text-anchor="middle">TXT</text>
 </svg>

@@ -13,7 +13,6 @@ from pathlib import Path
 from noxora_builder.config import Paths, default_paths, load_palette
 from noxora_builder.exceptions import NoxoraError, ValidationError
 from noxora_builder.generators.color_theme import DARK_FILE, LIGHT_FILE, generate_color_themes
-from noxora_builder.generators.folder_icons import build_folders, write_folders
 from noxora_builder.generators.icon_theme import build_icon_theme, write_icon_theme
 from noxora_builder.importers import material
 from noxora_builder.utils.json_utils import read_json, write_json
@@ -64,15 +63,8 @@ def cmd_generate_theme(paths: Paths, _: argparse.Namespace) -> None:
     log.info("color themes: %s", ", ".join(written) or "up to date")
 
 
-def cmd_generate_folders(paths: Paths, _: argparse.Namespace) -> None:
-    written = write_folders(paths, build_folders(paths, load_palette(paths)))
-    log.info("folder icons: %s", f"{len(written)} written" if written else "up to date")
-
-
 def cmd_generate_icons(paths: Paths, _: argparse.Namespace) -> None:
-    folders = build_folders(paths, load_palette(paths))
-    write_folders(paths, folders)
-    changed = write_icon_theme(paths, build_icon_theme(paths, folders))
+    changed = write_icon_theme(paths, build_icon_theme(paths))
     log.info("icon theme: %s", "written" if changed else "up to date")
 
 
@@ -144,8 +136,7 @@ COMMANDS = {
     "import-material": (cmd_import_material, "Import the pinned Material release (upstream/.../version.lock.json)"),
     "update-material": (cmd_update_material, "Explicitly switch to another Material release and re-import"),
     "generate-theme": (cmd_generate_theme, "Generate the color themes from the palettes"),
-    "generate-folders": (cmd_generate_folders, "Generate the custom folder SVGs"),
-    "generate-icons": (cmd_generate_icons, "Generate folder SVGs and the complete icon theme"),
+    "generate-icons": (cmd_generate_icons, "Generate the icon theme from the imported Material mappings"),
     "generate": (cmd_generate, "Generate all theme and icon outputs"),
     "validate": (cmd_validate, "Validate palettes, themes, icons, checksums and licenses"),
     "check-contrast": (cmd_check_contrast, "Write docs/CONTRAST_REPORT.md"),

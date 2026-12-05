@@ -3,7 +3,7 @@
 The importer reads the released .vsix (the effective, generated upstream icon
 theme), copies every SVG referenced by a file association byte-for-byte, and
 records a version lock, an asset manifest, checksums and an import report.
-Folder associations are deliberately not imported: Noxora ships its own folders.
+File and folder icons and all of their associations come from upstream unmodified.
 """
 
 from __future__ import annotations
@@ -30,7 +30,12 @@ SECTIONS = {
     "fileExtensions": "file-extensions.json",
     "fileNames": "file-names.json",
     "languageIds": "language-ids.json",
+    "folderNames": "folder-names.json",
+    "folderNamesExpanded": "folder-names-expanded.json",
+    "rootFolderNames": "root-folder-names.json",
+    "rootFolderNamesExpanded": "root-folder-names-expanded.json",
 }
+DEFAULTS = ("file", "folder", "folderExpanded", "rootFolder", "rootFolderExpanded")
 URL = "https://open-vsx.org/api/PKief/material-icon-theme/{v}/file/PKief.material-icon-theme-{v}.vsix"
 REPOSITORY = "https://github.com/material-extensions/vscode-material-icon-theme"
 
@@ -60,12 +65,11 @@ def import_material(paths: Paths, data: bytes, lock: dict[str, Any]) -> dict[str
     manifest: dict[str, Any] = json.loads(archive.read("extension/dist/material-icons.json"))
     light: dict[str, Any] = manifest.get("light", {})
 
-    used: set[str] = {manifest["file"]}
+    used: set[str] = {manifest[key] for key in DEFAULTS}
     for sec in SECTIONS:
-        used |= set(manifest[sec].values())
+        used |= set(manifest.get(sec, {}).values())
         used |= set(light.get(sec, {}).values())
-    if isinstance(light.get("file"), str):
-        used.add(light["file"])
+    used |= {light[key] for key in DEFAULTS if isinstance(light.get(key), str)}
 
     previous: dict[str, str] = {}
     checksum_file = paths.upstream / "checksums.json"
@@ -105,13 +109,14 @@ def import_material(paths: Paths, data: bytes, lock: dict[str, Any]) -> dict[str
 
     mapping_dir = paths.mappings / "material"
     for sec, filename in SECTIONS.items():
-        write_json(mapping_dir / filename, dict(sorted(manifest[sec].items())))
+        write_json(mapping_dir / filename, dict(sorted(manifest.get(sec, {}).items())))
     write_json(mapping_dir / "icon-definitions.json", definitions)
     light_out: dict[str, Any] = {sec: dict(sorted(light[sec].items())) for sec in SECTIONS if sec in light}
-    if isinstance(light.get("file"), str):
-        light_out["file"] = light["file"]
+    light_out |= {key: light[key] for key in DEFAULTS if isinstance(light.get(key), str)}
     write_json(mapping_dir / "light.json", light_out)
-    write_json(mapping_dir / "defaults.json", {"file": manifest["file"]})
+    defaults = {key: manifest[key] for key in DEFAULTS}
+    defaults["hidesExplorerArrows"] = bool(manifest.get("hidesExplorerArrows", False))
+    write_json(mapping_dir / "defaults.json", defaults)
 
     write_json(paths.upstream / "checksums.json", dict(sorted(checksums.items())))
     write_json(
@@ -127,8 +132,7 @@ def import_material(paths: Paths, data: bytes, lock: dict[str, Any]) -> dict[str
         "imported_at": datetime.now(UTC).strftime("%Y-%m-%d"),
         "icons": len(definitions),
         "files": len(checksums),
-        "associations": {sec: len(manifest[sec]) for sec in SECTIONS},
-        "folder_associations_skipped": len(manifest.get("folderNames", {})),
+        "associations": {sec: len(manifest.get(sec, {})) for sec in SECTIONS},
         "added": sorted(set(checksums) - set(previous)),
         "removed": sorted(set(previous) - set(checksums)),
         "changed": sorted(f for f in checksums if f in previous and previous[f] != checksums[f]),

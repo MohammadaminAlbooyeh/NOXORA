@@ -18,7 +18,6 @@ def validate_palette(paths: Paths, p: Palette) -> list[str]:
     required = {
         "syntax": {"keywords", "functions", "strings", "numbers", "types", "comments", "variables"},
         "background": {"editor", "sidebar", "activityBar", "terminal", "titleBar", "statusBar", "activeTab"},
-        "folders": {"default", "root"},
     }
     for group, keys in required.items():
         missing = keys - set(p[group])

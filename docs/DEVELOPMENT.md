@@ -12,7 +12,7 @@ Without Make: `python3 -m venv .venv && .venv/bin/pip install -e ".[dev]" && npm
 
 | Make | CLI | What it does |
 |---|---|---|
-| `make generate` | `python -m noxora_builder generate` | themes, folder SVGs, icon theme |
+| `make generate` | `python -m noxora_builder generate` | color themes and icon theme |
 | `make validate` | `… validate` | palettes, themes, SVG safety, references, checksums, licenses |
 | `make contrast` | `… check-contrast` | writes `docs/CONTRAST_REPORT.md` |
 | `make build` | `… build` | generate + validate + contrast |

@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
-  <path d="M2 7a1 1 0 0 1 1-1h6l2 2h10a1 1 0 0 1 1 1v1H3z" fill="#F07178" fill-opacity="0.55"/>
-  <path d="M1 9h22l-2 10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z" fill="#F07178"/>
-  <text x="12" y="19" font-family="JetBrains Mono, monospace" font-size="6" font-weight="bold" fill="#0D0D0D" text-anchor="middle" opacity="0.65">CFG</text>
-</svg>

@@ -23,7 +23,7 @@ def palette() -> Palette:
 @pytest.fixture
 def workspace(tmp_path: Path) -> Paths:
     """A scratch copy of the generator inputs, so tests never touch the repository."""
-    for name in ("palettes", "templates", "mappings", "upstream"):
+    for name in ("palettes", "mappings", "upstream"):
         shutil.copytree(REPO.root / name, tmp_path / name)
     for name in ("LICENSE", "THIRD_PARTY_NOTICES.md"):
         shutil.copy(REPO.root / name, tmp_path / name)

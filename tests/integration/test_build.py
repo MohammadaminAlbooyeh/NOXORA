@@ -1,9 +1,7 @@
 import json
-import shutil
 
 from noxora_builder.config import Paths, load_palette
 from noxora_builder.generators.color_theme import generate_color_themes
-from noxora_builder.generators.folder_icons import build_folders, write_folders
 from noxora_builder.generators.icon_theme import build_icon_theme, write_icon_theme
 from noxora_builder.validators.checksum_validator import validate_checksums
 from noxora_builder.validators.icon_validator import validate_icon_theme
@@ -13,15 +11,12 @@ from noxora_builder.validators.license_validator import validate_licenses
 def generate(paths: Paths) -> None:
     palette = load_palette(paths)
     generate_color_themes(paths, palette)
-    folders = build_folders(paths, palette)
-    write_folders(paths, folders)
-    write_icon_theme(paths, build_icon_theme(paths, folders))
+    write_icon_theme(paths, build_icon_theme(paths))
 
 
 def snapshot(paths: Paths) -> dict[str, bytes]:
     out = {}
-    for d in (paths.themes, paths.folder_icons):
-        out |= {f.name: f.read_bytes() for f in d.iterdir()}
+    out |= {f.name: f.read_bytes() for f in paths.themes.iterdir()}
     out["icon-theme"] = paths.icon_theme.read_bytes()
     return out
 
@@ -62,17 +57,24 @@ def test_representative_associations(repo: Paths) -> None:
     # no over-eager technology guesses
     assert langs.get("sql") != "postgresql" and ext.get("sql") != "postgresql"
     assert langs.get("yaml") != "kubernetes" and ext.get("yaml") != "kubernetes"
-    assert t["file"] == "file" and t["folder"] == "_folder"
+    assert t["file"] == "file"
 
 
-def test_unknown_folders_use_default_folder(repo: Paths) -> None:
+def test_folders_are_original_material(repo: Paths) -> None:
     t = json.loads(repo.icon_theme.read_text())
-    assert t["iconDefinitions"][t["folder"]]["iconPath"] == "./folders/folder.svg"
-    assert "infra" not in t["folderNames"]
+    defs = t["iconDefinitions"]
+    assert (t["folder"], t["folderExpanded"]) == ("folder", "folder-open")
+    assert (t["rootFolder"], t["rootFolderExpanded"]) == ("folder-root", "folder-root-open")
+    names, expanded = t["folderNames"], t["folderNamesExpanded"]
+    assert names["src"] == "folder-src" and expanded["src"] == "folder-src-open"
+    assert names["tests"] == "folder-test" and names[".github"] == "folder-github"
+    assert names["docker"] == "folder-docker"
+    for icon_id in {t["folder"], t["rootFolder"], *names.values(), *expanded.values()}:
+        assert defs[icon_id]["iconPath"].startswith("./material/")
+    assert not any(k.startswith("_folder") for k in defs)
 
 
-def test_custom_folders_never_touch_material(workspace: Paths) -> None:
+def test_generation_never_touches_material_assets(workspace: Paths) -> None:
     before = {f.name: f.read_bytes() for f in workspace.material_icons.iterdir()}
     generate(workspace)
     assert {f.name: f.read_bytes() for f in workspace.material_icons.iterdir()} == before
-    shutil.rmtree(workspace.folder_icons)

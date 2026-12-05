@@ -11,7 +11,6 @@ hard-code colors; `palettes/palette.json` is a generated, validated combination.
 | `semantic.json` | Soft Professional diagnostics and Git colors |
 | `terminal.json` | Copper & Ice terminal palette |
 | `highlights.json` | Ice Highlight selection and search colors |
-| `folders.json` | Crimson Steel folder colors |
 | `typography.json` | Recommended editor font settings (documentation only) |
 
 ## Crimson Ice (syntax)

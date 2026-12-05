@@ -3,14 +3,14 @@
 > Deep black. Crimson energy. Icy precision.
 
 A premium deep black theme for Visual Studio Code featuring **Crimson Ice**
-syntax highlighting, **Ice Blue** accents, authentic **Classic Material** file
-icons, and custom **Crimson Steel** folder icons.
+syntax highlighting, **Ice Blue** accents, and authentic **Classic Material** file
+and folder icons.
 
 The extension contains two independently selectable parts:
 
 - **Noxora Dark** — color theme (Noxora's own design)
-- **Noxora Icons** — file icon theme: original Material Icon Theme file icons
-  plus Noxora's own folder icons
+- **Noxora Icons** — file icon theme: the original Material Icon Theme file
+  and folder icons, bundled locally
 
 It is purely declarative: no code runs, nothing is downloaded, and Material Icon
 Theme does not need to be installed.
@@ -24,7 +24,7 @@ Theme does not need to be installed.
 | Accent | Ice Blue `#9AD5F5` |
 | Diagnostics & Git | Error `#E57373` · Warning `#EAC58A` · Info `#9AD5F5` · Success `#8FB996` · Modified `#E09B72` · Added `#B4C795` |
 | Terminal | Copper & Ice ANSI palette |
-| Folders (Crimson Steel) | Default `#8794A5` · Source `#82CFFF` · Tests `#C3E88D` · Docs `#FFCB6B` · Config `#F07178` · Database `#89DDFF`, … |
+| File & folder icons | Original Material Icon Theme, unmodified |
 
 Screenshots: _to be captured from a real VS Code window before release._
 
@@ -35,7 +35,7 @@ From the Marketplace (once published): search for **Noxora**.
 From a package:
 
 ```sh
-code --install-extension dist/noxora-0.1.1.vsix
+code --install-extension dist/noxora-0.1.3.vsix
 ```
 
 Then run **Preferences: Color Theme → Noxora Dark** and
@@ -63,7 +63,8 @@ Noxora never changes your settings.
 File icons cover every association of Material Icon Theme 5.41.0: 1,393 file
 extensions, 2,158 file names and 200 language ids, from Python, Rust and Go to
 Docker, Terraform, Kubernetes manifests, package managers, CI configs and
-databases. Sixteen folder categories have their own icon — see
+databases. Folder icons cover 4,694 folder names (544 specialized folder
+icons with open variants) — see
 [docs/ICON_THEME.md](docs/ICON_THEME.md).
 
 ## Development
@@ -89,10 +90,10 @@ and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Credits and license
 
-Noxora's color themes and folder icons are released under the MIT License
+Noxora's color themes are released under the MIT License
 ([LICENSE](LICENSE)).
 
-File icons and file associations are imported unmodified from
+File and folder icons and their associations are imported unmodified from
 [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme)
 v5.41.0, MIT License, © Material Extensions — see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). They are not Noxora artwork.

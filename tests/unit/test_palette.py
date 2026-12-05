@@ -30,7 +30,7 @@ def test_approved_palettes(palette) -> None:
     assert APPROVED_SYNTAX.items() <= palette["syntax"].items()
     assert APPROVED_BACKGROUND.items() <= palette["background"].items()
     assert palette["accent"]["primary"] == "#9AD5F5"
-    assert palette["folders"]["default"] == "#8794A5"
+    assert "folders" not in palette  # folders come from Material, not a palette
 
 
 def test_invalid_color_is_rejected(workspace: Paths) -> None:

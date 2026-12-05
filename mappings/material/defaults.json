@@ -1,3 +1,8 @@
 {
-  "file": "file"
+  "file": "file",
+  "folder": "folder",
+  "folderExpanded": "folder-open",
+  "rootFolder": "folder-root",
+  "rootFolderExpanded": "folder-root-open",
+  "hidesExplorerArrows": false
 }

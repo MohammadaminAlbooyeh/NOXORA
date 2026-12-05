@@ -11,11 +11,10 @@ Everything else in the repository is a development-time build engine
 palettes/*.json ──► generators/color_theme ──► themes/noxora-{dark,light}-color-theme.json
                     (workbench, textmate, semantic, terminal)
 
-templates/*.svg ┐
-palettes/folders├──► generators/folder_icons ──► icons/folders/*.svg ─┐
-mappings/custom ┘                                                     ├─► generators/icon_theme ──► icons/noxora-icon-theme.json
-upstream/.../version.lock.json ──► importers/material ──► icons/material/*.svg
-                                                     └──► mappings/material/*.json ─┘
+upstream/.../version.lock.json ──► importers/material ──► icons/material/*.svg  (file + folder icons)
+                                                     └──► mappings/material/*.json ─┐
+mappings/custom/overrides.json ─────────────────────────────────────────────────────┴─► generators/icon_theme
+                                                                                          ──► icons/noxora-icon-theme.json
 
 validators/* ──► `validate`, `check-contrast`, `package` (inspects the .vsix)
 ```
@@ -29,8 +28,7 @@ validators/* ──► `validate`, `check-contrast`, `package` (inspects the .vs
 | `generators/textmate_tokens.py`, `semantic_tokens.py` | Crimson Ice syntax rules |
 | `generators/terminal_colors.py` | Copper & Ice ANSI colors |
 | `generators/color_theme.py` | Assembles Noxora Dark; derives Noxora Light |
-| `generators/folder_icons.py` | Renders folder SVGs from `templates/` |
-| `generators/icon_theme.py` | Merges Material file mappings, overrides and folders |
+| `generators/icon_theme.py` | Builds the icon theme from Material mappings and approved overrides |
 | `importers/material.py` | Verified, byte-for-byte import of a pinned Material release |
 | `validators/*` | Palette, theme, SVG/mapping, checksum, license, contrast and VSIX checks |
 | `cli.py` | `python -m noxora_builder <command>` |

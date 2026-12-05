@@ -10,7 +10,7 @@ from noxora_builder.exceptions import PaletteError
 from noxora_builder.utils.colors import is_hex_color
 from noxora_builder.utils.json_utils import read_json
 
-PALETTE_FILES = ("background", "syntax", "accent", "semantic", "terminal", "highlights", "folders")
+PALETTE_FILES = ("background", "syntax", "accent", "semantic", "terminal", "highlights")
 NON_COLOR_KEYS = {"name"}
 
 
@@ -23,10 +23,6 @@ class Paths:
         return self.root / "palettes"
 
     @property
-    def templates(self) -> Path:
-        return self.root / "templates"
-
-    @property
     def themes(self) -> Path:
         return self.root / "themes"
 
@@ -37,10 +33,6 @@ class Paths:
     @property
     def material_icons(self) -> Path:
         return self.icons / "material"
-
-    @property
-    def folder_icons(self) -> Path:
-        return self.icons / "folders"
 
     @property
     def icon_theme(self) -> Path:

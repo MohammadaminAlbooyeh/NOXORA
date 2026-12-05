@@ -30,27 +30,27 @@ This rewrites the lock with the new artifact checksum, re-imports, and lists
 added, removed and changed icons in `import-report.json`. Review that report,
 compare icons visually, run the tests and record the update in CHANGELOG.md.
 
-## Folder icons — Noxora (original)
+## Folder icons — Noxora Crimson Steel (original)
 
 Rendered by `generate-folders` from `templates/*.template.svg` with colors from
 `palettes/folders.json` and names from `mappings/custom/folder-aliases.json`.
 Each category has closed and opened variants; the root folder has its own pair
-(marked with a small ring). Unknown folders use Desert Sand `#C5B28D`.
+(marked with a small ring). Unknown folders use Crimson Steel `#8794A5`.
 
 | Category | Color | Folder names |
 |---|---|---|
-| Source | `#7095B5` | src, source, sources |
-| Services | `#7095B5` | service, services |
-| API | `#80B8C2` | api, apis, routes, endpoints |
-| Tests | `#94B59A` | test, tests, spec, specs, `__tests__` |
-| Docs | `#E5B567` | doc, docs, documentation |
-| Config | `#8C949E` | config, configs, configuration, settings |
-| Database | `#529E9A` | db, database, databases, migrations |
-| Security | `#C58B62` | security, auth, authentication, certificates, certs |
-| Assets | `#AD98C4` | assets, images, media, static, resources |
-| Utilities | `#8C949E` | utils, utilities, helpers, common |
-| Build | `#BFA070` | build, dist, target, out |
-| Scripts | `#C5B28D` | scripts, bin |
+| Source | `#82CFFF` | src, source, sources |
+| Services | `#82CFFF` | service, services |
+| API | `#89DDFF` | api, apis, routes, endpoints |
+| Tests | `#C3E88D` | test, tests, spec, specs, `__tests__` |
+| Docs | `#FFCB6B` | doc, docs, documentation |
+| Config | `#F07178` | config, configs, configuration, settings |
+| Database | `#89DDFF` | db, database, databases, migrations |
+| Security | `#D98B9E` | security, auth, authentication, certificates, certs |
+| Assets | `#BB9AF7` | assets, images, media, static, resources |
+| Utilities | `#A0AAB8` | utils, utilities, helpers, common |
+| Build | `#D5B778` | build, dist, target, out |
+| Scripts | `#8794A5` | scripts, bin |
 | Docker | `#2496ED` | docker |
 | Kubernetes | `#326CE5` | kubernetes, k8s |
 | Terraform | `#844FBA` | terraform |

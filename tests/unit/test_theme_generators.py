@@ -40,7 +40,7 @@ def test_crimson_ice_token_rules(palette) -> None:
     assert _rule(rules, "Strings")["settings"]["foreground"] == "#C3E88D"
     assert _rule(rules, "Numbers")["settings"]["foreground"] == "#FFCB6B"
     assert _rule(rules, "Classes and types")["settings"]["foreground"] == "#89DDFF"
-    assert _rule(rules, "Comments")["settings"] == {"foreground": "#808080", "fontStyle": "italic"}
+    assert _rule(rules, "Comments")["settings"] == {"foreground": "#888888", "fontStyle": "italic"}
     assert _rule(rules, "Variables")["settings"]["foreground"] == "#E4E4E4"
 
 

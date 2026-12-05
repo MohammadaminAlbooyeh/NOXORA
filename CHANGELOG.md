@@ -11,7 +11,7 @@ All notable changes to the Noxora extension will be documented in this file.
   39 TextMate rules and semantic highlighting.
 - Noxora Icons: file icons and associations imported unmodified from Material
   Icon Theme 5.41.0 (MIT), pinned by commit and checksum.
-- Desert Sand folder icons in 16 categories with opened, closed and root variants.
+- Crimson Steel folder icons in 16 categories with opened, closed and root variants.
 - Python build engine (`python -m noxora_builder`), centralized palettes,
   validators, contrast report, tests and GitHub Actions workflows.
 - Noxora Light, derived automatically from Noxora Dark.

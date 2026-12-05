@@ -1,4 +1,4 @@
-"""Custom Desert Sand folder icons, rendered from SVG templates."""
+"""Custom Crimson Steel folder icons, rendered from SVG templates."""
 
 from __future__ import annotations
 

@@ -5,7 +5,7 @@
   "strings": "#C3E88D",
   "numbers": "#FFCB6B",
   "types": "#89DDFF",
-  "comments": "#808080",
+  "comments": "#888888",
   "variables": "#E4E4E4",
   "punctuation": "#B0B0B0"
 }

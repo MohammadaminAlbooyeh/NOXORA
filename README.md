@@ -4,7 +4,7 @@
 
 A premium deep black theme for Visual Studio Code featuring **Crimson Ice**
 syntax highlighting, **Ice Blue** accents, authentic **Classic Material** file
-icons, and custom **Desert Sand** folder icons.
+icons, and custom **Crimson Steel** folder icons.
 
 The extension contains two independently selectable parts:
 
@@ -20,11 +20,11 @@ Theme does not need to be installed.
 | | |
 |---|---|
 | Backgrounds | Editor `#121212` · Sidebar `#101010` · Activity bar & terminal `#0D0D0D` · Title & status bar `#080B10` · Active tab `#161616` |
-| Syntax (Crimson Ice) | Keywords `#F07178` · Functions `#82CFFF` · Strings `#C3E88D` · Numbers `#FFCB6B` · Types `#89DDFF` · Comments `#808080` · Variables `#E4E4E4` |
+| Syntax (Crimson Ice) | Keywords `#F07178` · Functions `#82CFFF` · Strings `#C3E88D` · Numbers `#FFCB6B` · Types `#89DDFF` · Comments `#888888` · Variables `#E4E4E4` |
 | Accent | Ice Blue `#9AD5F5` |
 | Diagnostics & Git | Error `#E57373` · Warning `#EAC58A` · Info `#9AD5F5` · Success `#8FB996` · Modified `#E09B72` · Added `#B4C795` |
 | Terminal | Copper & Ice ANSI palette |
-| Folders | Desert Sand `#C5B28D`, with muted colors for src, tests, docs, config, … |
+| Folders (Crimson Steel) | Default `#8794A5` · Source `#82CFFF` · Tests `#C3E88D` · Docs `#FFCB6B` · Config `#F07178` · Database `#89DDFF`, … |
 
 Screenshots: _to be captured from a real VS Code window before release._
 

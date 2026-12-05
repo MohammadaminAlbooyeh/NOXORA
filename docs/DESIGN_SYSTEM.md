@@ -11,7 +11,7 @@ hard-code colors; `palettes/palette.json` is a generated, validated combination.
 | `semantic.json` | Soft Professional diagnostics and Git colors |
 | `terminal.json` | Copper & Ice terminal palette |
 | `highlights.json` | Ice Highlight selection and search colors |
-| `folders.json` | Desert Sand and specialized folder colors |
+| `folders.json` | Crimson Steel folder colors |
 | `typography.json` | Recommended editor font settings (documentation only) |
 
 ## Crimson Ice (syntax)
@@ -23,7 +23,7 @@ hard-code colors; `palettes/palette.json` is a generated, validated combination.
 | Strings `#C3E88D` | Lime Green | template literals, characters, CSS values, inline code |
 | Numbers `#FFCB6B` | Soft Gold | booleans, null, constants, enum members, decorators/annotations (italic), HTML attributes, CSS selectors |
 | Types `#89DDFF` | Ice Cyan | classes, interfaces, structs, enums, generics, namespaces, operators, escapes, regular expressions |
-| Comments `#808080` | Neutral Gray | italic |
+| Comments `#888888` | Neutral Gray | italic (was `#808080`; raised for contrast on the active line) |
 | Variables `#E4E4E4` | Soft White | parameters (italic), properties, editor foreground |
 | Punctuation `#B0B0B0` | — | brackets, separators (derived neutral) |
 

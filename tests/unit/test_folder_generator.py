@@ -7,18 +7,18 @@ from noxora_builder.config import Paths, load_palette
 from noxora_builder.generators.folder_icons import build_folders
 
 APPROVED = {
-    "src": "#7095B5",
-    "services": "#7095B5",
-    "api": "#80B8C2",
-    "tests": "#94B59A",
-    "docs": "#E5B567",
-    "config": "#8C949E",
-    "database": "#529E9A",
-    "security": "#C58B62",
-    "assets": "#AD98C4",
-    "utils": "#8C949E",
-    "build": "#BFA070",
-    "scripts": "#C5B28D",
+    "src": "#82CFFF",
+    "services": "#82CFFF",
+    "api": "#89DDFF",
+    "tests": "#C3E88D",
+    "docs": "#FFCB6B",
+    "config": "#F07178",
+    "database": "#89DDFF",
+    "security": "#D98B9E",
+    "assets": "#BB9AF7",
+    "utils": "#A0AAB8",
+    "build": "#D5B778",
+    "scripts": "#8794A5",
     "docker": "#2496ED",
     "kubernetes": "#326CE5",
     "terraform": "#844FBA",
@@ -41,7 +41,7 @@ def test_every_specialized_folder_has_both_states(repo: Paths, palette) -> None:
 def test_default_and_root_variants(repo: Paths, palette) -> None:
     files = build_folders(repo, palette).files
     for name in ("folder.svg", "folder-open.svg", "folder-root.svg", "folder-root-open.svg"):
-        assert fill(files[name]) == "#C5B28D"
+        assert fill(files[name]) == "#8794A5"
     assert files["folder.svg"] != files["folder-root.svg"]
 
 

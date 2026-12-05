@@ -12,7 +12,7 @@ APPROVED_SYNTAX = {
     "strings": "#C3E88D",
     "numbers": "#FFCB6B",
     "types": "#89DDFF",
-    "comments": "#808080",
+    "comments": "#888888",
     "variables": "#E4E4E4",
 }
 APPROVED_BACKGROUND = {
@@ -30,7 +30,7 @@ def test_approved_palettes(palette) -> None:
     assert APPROVED_SYNTAX.items() <= palette["syntax"].items()
     assert APPROVED_BACKGROUND.items() <= palette["background"].items()
     assert palette["accent"]["primary"] == "#9AD5F5"
-    assert palette["folders"]["default"] == "#C5B28D"
+    assert palette["folders"]["default"] == "#8794A5"
 
 
 def test_invalid_color_is_rejected(workspace: Paths) -> None:

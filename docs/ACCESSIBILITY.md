@@ -9,19 +9,22 @@ changed automatically.
 ## Current findings (Noxora Dark)
 
 All seven Crimson Ice colors meet 4.5:1 on the editor background
-(comments: 4.74:1). Five checks fall short:
+(comments: 5.28:1).
 
-| Check | Ratio | Smallest fix that reaches the target |
+Applied corrections (approved):
+
+| Change | Reason | Result |
 |---|---|---|
-| Comments on active line | 4.06 | comments `#808080` → `#888888` (4.53) |
-| Comments on search match | 3.45 | comments → `#959595` (4.55) |
-| Comments on selection | 2.63 | comments → `#ABABAB` (4.53) — would make comments as bright as punctuation |
-| Keywords on selection | 3.63 | lighten the selection background, or accept (selection is transient) |
-| Input placeholder | 2.71 | `foregroundDim` `#5C5C5C` → `#636363` (3.01) |
+| Comments `#808080` → `#888888` | comments on the active line were 4.06:1 | 4.53:1 |
+| `foregroundDim` `#5C5C5C` → `#636363` | input placeholders were 2.71:1 | 3.01:1 |
 
-Proposal: adopt `#888888` for comments (active line is permanent, so it matters
-most) and `#636363` for placeholders; accept the selection and search cases,
-which are transient states. These are proposals only and need design approval.
+Accepted below target (transient states, by decision):
+
+| Check | Ratio |
+|---|---|
+| Comments on selection | 2.93 |
+| Keywords on selection | 3.63 |
+| Comments on search match | 3.84 |
 
 Not yet done: review with color-vision-deficiency simulation, and review in a
 real VS Code window. Automated ratios are not a full WCAG audit.

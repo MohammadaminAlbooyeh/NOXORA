@@ -25,6 +25,11 @@
         "label": "Noxora Dark",
         "uiTheme": "vs-dark",
         "path": "./themes/noxora-dark-color-theme.json"
+      },
+      {
+        "label": "Noxora Light",
+        "uiTheme": "vs",
+        "path": "./themes/noxora-light-color-theme.json"
       }
     ],
     "iconThemes": [

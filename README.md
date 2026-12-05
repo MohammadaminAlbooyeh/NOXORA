@@ -11,6 +11,7 @@ cohesive, professional developer environment.
 
 - **Noxora Dark** color theme — deep black backgrounds with copper & ice
   syntax highlighting.
+- **Noxora Light** color theme — warm paper background with the same copper & ice palette.
 - **Noxora Icons** file icon theme — Desert Sand folder icons and native
   language/framework/tool icons.
 

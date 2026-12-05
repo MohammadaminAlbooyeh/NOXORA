@@ -8,3 +8,5 @@ All notable changes to the Noxora extension will be documented in this file.
 - Initial Noxora Dark color theme (deep black, copper & ice syntax palette).
 - Noxora file icon theme with Desert Sand folder icons.
 - Icon coverage for core languages, frameworks, DevOps tools, databases, and config/docs files.
+- Noxora Light color theme.
+- Icons for shell, Svelte, Astro, Lua, R, Scala, GraphQL and more; images, video, audio, fonts, PDF, archives, CSV/XML; tool configs (ESLint, Prettier, Vite, tsconfig, Makefile); language ID mappings and extra folder names.

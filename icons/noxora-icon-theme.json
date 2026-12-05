@@ -1,85 +1,306 @@
 {
   "iconDefinitions": {
-    "_folder": { "iconPath": "./images/folders/folder.svg" },
-    "_folder_open": { "iconPath": "./images/folders/folder-open.svg" },
-    "_folder_src": { "iconPath": "./images/folders/folder-src.svg" },
-    "_folder_src_open": { "iconPath": "./images/folders/folder-src-open.svg" },
-    "_folder_tests": { "iconPath": "./images/folders/folder-tests.svg" },
-    "_folder_tests_open": { "iconPath": "./images/folders/folder-tests-open.svg" },
-    "_folder_docs": { "iconPath": "./images/folders/folder-docs.svg" },
-    "_folder_docs_open": { "iconPath": "./images/folders/folder-docs-open.svg" },
-    "_folder_config": { "iconPath": "./images/folders/folder-config.svg" },
-    "_folder_config_open": { "iconPath": "./images/folders/folder-config-open.svg" },
-    "_folder_database": { "iconPath": "./images/folders/folder-database.svg" },
-    "_folder_database_open": { "iconPath": "./images/folders/folder-database-open.svg" },
-    "_folder_security": { "iconPath": "./images/folders/folder-security.svg" },
-    "_folder_security_open": { "iconPath": "./images/folders/folder-security-open.svg" },
-    "_folder_assets": { "iconPath": "./images/folders/folder-assets.svg" },
-    "_folder_assets_open": { "iconPath": "./images/folders/folder-assets-open.svg" },
-    "_folder_api": { "iconPath": "./images/folders/folder-api.svg" },
-    "_folder_api_open": { "iconPath": "./images/folders/folder-api-open.svg" },
-    "_folder_build": { "iconPath": "./images/folders/folder-build.svg" },
-    "_folder_build_open": { "iconPath": "./images/folders/folder-build-open.svg" },
-    "_folder_docker": { "iconPath": "./images/folders/folder-docker.svg" },
-    "_folder_docker_open": { "iconPath": "./images/folders/folder-docker-open.svg" },
-    "_folder_kubernetes": { "iconPath": "./images/folders/folder-kubernetes.svg" },
-    "_folder_kubernetes_open": { "iconPath": "./images/folders/folder-kubernetes-open.svg" },
-    "_folder_github": { "iconPath": "./images/folders/folder-github.svg" },
-    "_folder_github_open": { "iconPath": "./images/folders/folder-github-open.svg" },
-
-    "_lang_python": { "iconPath": "./images/languages/python.svg" },
-    "_lang_javascript": { "iconPath": "./images/languages/javascript.svg" },
-    "_lang_typescript": { "iconPath": "./images/languages/typescript.svg" },
-    "_lang_java": { "iconPath": "./images/languages/java.svg" },
-    "_lang_rust": { "iconPath": "./images/languages/rust.svg" },
-    "_lang_go": { "iconPath": "./images/languages/go.svg" },
-    "_lang_c": { "iconPath": "./images/languages/c.svg" },
-    "_lang_cpp": { "iconPath": "./images/languages/cpp.svg" },
-    "_lang_csharp": { "iconPath": "./images/languages/csharp.svg" },
-    "_lang_php": { "iconPath": "./images/languages/php.svg" },
-    "_lang_ruby": { "iconPath": "./images/languages/ruby.svg" },
-    "_lang_swift": { "iconPath": "./images/languages/swift.svg" },
-    "_lang_kotlin": { "iconPath": "./images/languages/kotlin.svg" },
-    "_lang_dart": { "iconPath": "./images/languages/dart.svg" },
-    "_lang_html": { "iconPath": "./images/languages/html.svg" },
-    "_lang_css": { "iconPath": "./images/languages/css.svg" },
-    "_lang_sql": { "iconPath": "./images/languages/sql.svg" },
-
-    "_fw_django": { "iconPath": "./images/frameworks/django.svg" },
-    "_fw_fastapi": { "iconPath": "./images/frameworks/fastapi.svg" },
-    "_fw_flask": { "iconPath": "./images/frameworks/flask.svg" },
-    "_fw_react": { "iconPath": "./images/frameworks/react.svg" },
-    "_fw_vue": { "iconPath": "./images/frameworks/vue.svg" },
-    "_fw_nodejs": { "iconPath": "./images/frameworks/nodejs.svg" },
-    "_fw_nextjs": { "iconPath": "./images/frameworks/nextjs.svg" },
-
-    "_devops_docker": { "iconPath": "./images/devops/docker.svg" },
-    "_devops_kubernetes": { "iconPath": "./images/devops/kubernetes.svg" },
-    "_devops_terraform": { "iconPath": "./images/devops/terraform.svg" },
-    "_devops_nginx": { "iconPath": "./images/devops/nginx.svg" },
-
-    "_db_postgresql": { "iconPath": "./images/databases/postgresql.svg" },
-    "_db_mysql": { "iconPath": "./images/databases/mysql.svg" },
-    "_db_mongodb": { "iconPath": "./images/databases/mongodb.svg" },
-    "_db_redis": { "iconPath": "./images/databases/redis.svg" },
-
-    "_vcs_git": { "iconPath": "./images/vcs/git.svg" },
-    "_vcs_github": { "iconPath": "./images/vcs/github.svg" },
-
-    "_cfg_json": { "iconPath": "./images/config/json.svg" },
-    "_cfg_yaml": { "iconPath": "./images/config/yaml.svg" },
-    "_cfg_toml": { "iconPath": "./images/config/toml.svg" },
-    "_cfg_env": { "iconPath": "./images/config/env.svg" },
-    "_cfg_lock": { "iconPath": "./images/config/lock.svg" },
-
-    "_doc_markdown": { "iconPath": "./images/docs/markdown.svg" },
-    "_doc_readme": { "iconPath": "./images/docs/readme.svg" },
-    "_doc_license": { "iconPath": "./images/docs/license.svg" },
-    "_doc_text": { "iconPath": "./images/docs/text.svg" },
-
-    "_file": { "iconPath": "./images/generic/file.svg" }
+    "_folder": {
+      "iconPath": "./images/folders/folder.svg"
+    },
+    "_folder_open": {
+      "iconPath": "./images/folders/folder-open.svg"
+    },
+    "_folder_src": {
+      "iconPath": "./images/folders/folder-src.svg"
+    },
+    "_folder_src_open": {
+      "iconPath": "./images/folders/folder-src-open.svg"
+    },
+    "_folder_tests": {
+      "iconPath": "./images/folders/folder-tests.svg"
+    },
+    "_folder_tests_open": {
+      "iconPath": "./images/folders/folder-tests-open.svg"
+    },
+    "_folder_docs": {
+      "iconPath": "./images/folders/folder-docs.svg"
+    },
+    "_folder_docs_open": {
+      "iconPath": "./images/folders/folder-docs-open.svg"
+    },
+    "_folder_config": {
+      "iconPath": "./images/folders/folder-config.svg"
+    },
+    "_folder_config_open": {
+      "iconPath": "./images/folders/folder-config-open.svg"
+    },
+    "_folder_database": {
+      "iconPath": "./images/folders/folder-database.svg"
+    },
+    "_folder_database_open": {
+      "iconPath": "./images/folders/folder-database-open.svg"
+    },
+    "_folder_security": {
+      "iconPath": "./images/folders/folder-security.svg"
+    },
+    "_folder_security_open": {
+      "iconPath": "./images/folders/folder-security-open.svg"
+    },
+    "_folder_assets": {
+      "iconPath": "./images/folders/folder-assets.svg"
+    },
+    "_folder_assets_open": {
+      "iconPath": "./images/folders/folder-assets-open.svg"
+    },
+    "_folder_api": {
+      "iconPath": "./images/folders/folder-api.svg"
+    },
+    "_folder_api_open": {
+      "iconPath": "./images/folders/folder-api-open.svg"
+    },
+    "_folder_build": {
+      "iconPath": "./images/folders/folder-build.svg"
+    },
+    "_folder_build_open": {
+      "iconPath": "./images/folders/folder-build-open.svg"
+    },
+    "_folder_docker": {
+      "iconPath": "./images/folders/folder-docker.svg"
+    },
+    "_folder_docker_open": {
+      "iconPath": "./images/folders/folder-docker-open.svg"
+    },
+    "_folder_kubernetes": {
+      "iconPath": "./images/folders/folder-kubernetes.svg"
+    },
+    "_folder_kubernetes_open": {
+      "iconPath": "./images/folders/folder-kubernetes-open.svg"
+    },
+    "_folder_github": {
+      "iconPath": "./images/folders/folder-github.svg"
+    },
+    "_folder_github_open": {
+      "iconPath": "./images/folders/folder-github-open.svg"
+    },
+    "_lang_python": {
+      "iconPath": "./images/languages/python.svg"
+    },
+    "_lang_javascript": {
+      "iconPath": "./images/languages/javascript.svg"
+    },
+    "_lang_typescript": {
+      "iconPath": "./images/languages/typescript.svg"
+    },
+    "_lang_java": {
+      "iconPath": "./images/languages/java.svg"
+    },
+    "_lang_rust": {
+      "iconPath": "./images/languages/rust.svg"
+    },
+    "_lang_go": {
+      "iconPath": "./images/languages/go.svg"
+    },
+    "_lang_c": {
+      "iconPath": "./images/languages/c.svg"
+    },
+    "_lang_cpp": {
+      "iconPath": "./images/languages/cpp.svg"
+    },
+    "_lang_csharp": {
+      "iconPath": "./images/languages/csharp.svg"
+    },
+    "_lang_php": {
+      "iconPath": "./images/languages/php.svg"
+    },
+    "_lang_ruby": {
+      "iconPath": "./images/languages/ruby.svg"
+    },
+    "_lang_swift": {
+      "iconPath": "./images/languages/swift.svg"
+    },
+    "_lang_kotlin": {
+      "iconPath": "./images/languages/kotlin.svg"
+    },
+    "_lang_dart": {
+      "iconPath": "./images/languages/dart.svg"
+    },
+    "_lang_html": {
+      "iconPath": "./images/languages/html.svg"
+    },
+    "_lang_css": {
+      "iconPath": "./images/languages/css.svg"
+    },
+    "_lang_sql": {
+      "iconPath": "./images/languages/sql.svg"
+    },
+    "_fw_django": {
+      "iconPath": "./images/frameworks/django.svg"
+    },
+    "_fw_fastapi": {
+      "iconPath": "./images/frameworks/fastapi.svg"
+    },
+    "_fw_flask": {
+      "iconPath": "./images/frameworks/flask.svg"
+    },
+    "_fw_react": {
+      "iconPath": "./images/frameworks/react.svg"
+    },
+    "_fw_vue": {
+      "iconPath": "./images/frameworks/vue.svg"
+    },
+    "_fw_nodejs": {
+      "iconPath": "./images/frameworks/nodejs.svg"
+    },
+    "_fw_nextjs": {
+      "iconPath": "./images/frameworks/nextjs.svg"
+    },
+    "_devops_docker": {
+      "iconPath": "./images/devops/docker.svg"
+    },
+    "_devops_kubernetes": {
+      "iconPath": "./images/devops/kubernetes.svg"
+    },
+    "_devops_terraform": {
+      "iconPath": "./images/devops/terraform.svg"
+    },
+    "_devops_nginx": {
+      "iconPath": "./images/devops/nginx.svg"
+    },
+    "_db_postgresql": {
+      "iconPath": "./images/databases/postgresql.svg"
+    },
+    "_db_mysql": {
+      "iconPath": "./images/databases/mysql.svg"
+    },
+    "_db_mongodb": {
+      "iconPath": "./images/databases/mongodb.svg"
+    },
+    "_db_redis": {
+      "iconPath": "./images/databases/redis.svg"
+    },
+    "_vcs_git": {
+      "iconPath": "./images/vcs/git.svg"
+    },
+    "_vcs_github": {
+      "iconPath": "./images/vcs/github.svg"
+    },
+    "_cfg_json": {
+      "iconPath": "./images/config/json.svg"
+    },
+    "_cfg_yaml": {
+      "iconPath": "./images/config/yaml.svg"
+    },
+    "_cfg_toml": {
+      "iconPath": "./images/config/toml.svg"
+    },
+    "_cfg_env": {
+      "iconPath": "./images/config/env.svg"
+    },
+    "_cfg_lock": {
+      "iconPath": "./images/config/lock.svg"
+    },
+    "_doc_markdown": {
+      "iconPath": "./images/docs/markdown.svg"
+    },
+    "_doc_readme": {
+      "iconPath": "./images/docs/readme.svg"
+    },
+    "_doc_license": {
+      "iconPath": "./images/docs/license.svg"
+    },
+    "_doc_text": {
+      "iconPath": "./images/docs/text.svg"
+    },
+    "_file": {
+      "iconPath": "./images/generic/file.svg"
+    },
+    "_lang_shell": {
+      "iconPath": "./images/languages/shell.svg"
+    },
+    "_lang_lua": {
+      "iconPath": "./images/languages/lua.svg"
+    },
+    "_lang_r": {
+      "iconPath": "./images/languages/r.svg"
+    },
+    "_lang_scala": {
+      "iconPath": "./images/languages/scala.svg"
+    },
+    "_lang_perl": {
+      "iconPath": "./images/languages/perl.svg"
+    },
+    "_lang_haskell": {
+      "iconPath": "./images/languages/haskell.svg"
+    },
+    "_lang_elixir": {
+      "iconPath": "./images/languages/elixir.svg"
+    },
+    "_lang_zig": {
+      "iconPath": "./images/languages/zig.svg"
+    },
+    "_lang_powershell": {
+      "iconPath": "./images/languages/powershell.svg"
+    },
+    "_lang_graphql": {
+      "iconPath": "./images/languages/graphql.svg"
+    },
+    "_lang_svelte": {
+      "iconPath": "./images/frameworks/svelte.svg"
+    },
+    "_lang_astro": {
+      "iconPath": "./images/frameworks/astro.svg"
+    },
+    "_cfg_xml": {
+      "iconPath": "./images/config/xml.svg"
+    },
+    "_cfg_csv": {
+      "iconPath": "./images/config/csv.svg"
+    },
+    "_cfg_ini": {
+      "iconPath": "./images/config/ini.svg"
+    },
+    "_cfg_makefile": {
+      "iconPath": "./images/devops/makefile.svg"
+    },
+    "_cfg_tsconfig": {
+      "iconPath": "./images/config/tsconfig.svg"
+    },
+    "_cfg_eslint": {
+      "iconPath": "./images/config/eslint.svg"
+    },
+    "_cfg_prettier": {
+      "iconPath": "./images/config/prettier.svg"
+    },
+    "_cfg_vite": {
+      "iconPath": "./images/config/vite.svg"
+    },
+    "_cfg_pip": {
+      "iconPath": "./images/config/requirements.svg"
+    },
+    "_media_image": {
+      "iconPath": "./images/media/image.svg"
+    },
+    "_media_svg": {
+      "iconPath": "./images/media/svg.svg"
+    },
+    "_media_video": {
+      "iconPath": "./images/media/video.svg"
+    },
+    "_media_audio": {
+      "iconPath": "./images/media/audio.svg"
+    },
+    "_media_font": {
+      "iconPath": "./images/media/font.svg"
+    },
+    "_doc_pdf": {
+      "iconPath": "./images/docs/pdf.svg"
+    },
+    "_doc_archive": {
+      "iconPath": "./images/generic/archive.svg"
+    },
+    "_doc_log": {
+      "iconPath": "./images/docs/log.svg"
+    },
+    "_cfg_binary": {
+      "iconPath": "./images/generic/binary.svg"
+    }
   },
-
   "folderNames": {
     "src": "_folder_src",
     "source": "_folder_src",
@@ -116,7 +337,23 @@
     "docker": "_folder_docker",
     "kubernetes": "_folder_kubernetes",
     "k8s": "_folder_kubernetes",
-    ".github": "_folder_github"
+    ".github": "_folder_github",
+    "scripts": "_folder_build",
+    "bin": "_folder_build",
+    "images": "_folder_assets",
+    "img": "_folder_assets",
+    "fonts": "_folder_assets",
+    "lib": "_folder_src",
+    "app": "_folder_src",
+    "components": "_folder_src",
+    "e2e": "_folder_tests",
+    "migrations": "_folder_database",
+    "prisma": "_folder_database",
+    ".vscode": "_folder_config",
+    "helm": "_folder_kubernetes",
+    ".devcontainer": "_folder_docker",
+    "routes": "_folder_api",
+    "target": "_folder_build"
   },
   "folderNamesExpanded": {
     "src": "_folder_src_open",
@@ -154,17 +391,32 @@
     "docker": "_folder_docker_open",
     "kubernetes": "_folder_kubernetes_open",
     "k8s": "_folder_kubernetes_open",
-    ".github": "_folder_github_open"
+    ".github": "_folder_github_open",
+    "scripts": "_folder_build_open",
+    "bin": "_folder_build_open",
+    "images": "_folder_assets_open",
+    "img": "_folder_assets_open",
+    "fonts": "_folder_assets_open",
+    "lib": "_folder_src_open",
+    "app": "_folder_src_open",
+    "components": "_folder_src_open",
+    "e2e": "_folder_tests_open",
+    "migrations": "_folder_database_open",
+    "prisma": "_folder_database_open",
+    ".vscode": "_folder_config_open",
+    "helm": "_folder_kubernetes_open",
+    ".devcontainer": "_folder_docker_open",
+    "routes": "_folder_api_open",
+    "target": "_folder_build_open"
   },
-
   "fileExtensions": {
     "py": "_lang_python",
     "js": "_lang_javascript",
     "mjs": "_lang_javascript",
     "cjs": "_lang_javascript",
-    "jsx": "_lang_javascript",
+    "jsx": "_fw_react",
     "ts": "_lang_typescript",
-    "tsx": "_lang_typescript",
+    "tsx": "_fw_react",
     "java": "_lang_java",
     "rs": "_lang_rust",
     "go": "_lang_go",
@@ -187,7 +439,6 @@
     "sass": "_lang_css",
     "less": "_lang_css",
     "sql": "_lang_sql",
-
     "json": "_cfg_json",
     "jsonc": "_cfg_json",
     "yml": "_cfg_yaml",
@@ -195,12 +446,76 @@
     "toml": "_cfg_toml",
     "env": "_cfg_env",
     "lock": "_cfg_lock",
-
     "md": "_doc_markdown",
     "markdown": "_doc_markdown",
-    "txt": "_doc_text"
+    "txt": "_doc_text",
+    "sh": "_lang_shell",
+    "bash": "_lang_shell",
+    "zsh": "_lang_shell",
+    "fish": "_lang_shell",
+    "lua": "_lang_lua",
+    "r": "_lang_r",
+    "scala": "_lang_scala",
+    "sc": "_lang_scala",
+    "pl": "_lang_perl",
+    "pm": "_lang_perl",
+    "hs": "_lang_haskell",
+    "ex": "_lang_elixir",
+    "exs": "_lang_elixir",
+    "zig": "_lang_zig",
+    "ps1": "_lang_powershell",
+    "psm1": "_lang_powershell",
+    "graphql": "_lang_graphql",
+    "gql": "_lang_graphql",
+    "svelte": "_lang_svelte",
+    "astro": "_lang_astro",
+    "vue": "_fw_vue",
+    "xml": "_cfg_xml",
+    "plist": "_cfg_xml",
+    "csv": "_cfg_csv",
+    "tsv": "_cfg_csv",
+    "ini": "_cfg_ini",
+    "cfg": "_cfg_ini",
+    "conf": "_cfg_ini",
+    "tf": "_devops_terraform",
+    "tfvars": "_devops_terraform",
+    "png": "_media_image",
+    "jpg": "_media_image",
+    "jpeg": "_media_image",
+    "gif": "_media_image",
+    "webp": "_media_image",
+    "ico": "_media_image",
+    "bmp": "_media_image",
+    "avif": "_media_image",
+    "svg": "_media_svg",
+    "mp4": "_media_video",
+    "mov": "_media_video",
+    "webm": "_media_video",
+    "mkv": "_media_video",
+    "mp3": "_media_audio",
+    "wav": "_media_audio",
+    "ogg": "_media_audio",
+    "flac": "_media_audio",
+    "ttf": "_media_font",
+    "otf": "_media_font",
+    "woff": "_media_font",
+    "woff2": "_media_font",
+    "pdf": "_doc_pdf",
+    "zip": "_doc_archive",
+    "tar": "_doc_archive",
+    "gz": "_doc_archive",
+    "tgz": "_doc_archive",
+    "rar": "_doc_archive",
+    "7z": "_doc_archive",
+    "log": "_doc_log",
+    "exe": "_cfg_binary",
+    "dll": "_cfg_binary",
+    "so": "_cfg_binary",
+    "dylib": "_cfg_binary",
+    "bin": "_cfg_binary",
+    "wasm": "_cfg_binary",
+    "rst": "_doc_text"
   },
-
   "fileNames": {
     "dockerfile": "_devops_docker",
     "docker-compose.yml": "_devops_docker",
@@ -224,12 +539,97 @@
     "variables.tf": "_devops_terraform",
     ".env": "_cfg_env",
     ".env.local": "_cfg_env",
-    ".env.example": "_cfg_env"
+    ".env.example": "_cfg_env",
+    "makefile": "_cfg_makefile",
+    "gnumakefile": "_cfg_makefile",
+    "cmakelists.txt": "_cfg_makefile",
+    "tsconfig.json": "_cfg_tsconfig",
+    "jsconfig.json": "_cfg_tsconfig",
+    ".eslintrc": "_cfg_eslint",
+    ".eslintrc.js": "_cfg_eslint",
+    ".eslintrc.json": "_cfg_eslint",
+    "eslint.config.js": "_cfg_eslint",
+    "eslint.config.mjs": "_cfg_eslint",
+    ".eslintignore": "_cfg_eslint",
+    ".prettierrc": "_cfg_prettier",
+    ".prettierrc.json": "_cfg_prettier",
+    "prettier.config.js": "_cfg_prettier",
+    ".prettierignore": "_cfg_prettier",
+    "vite.config.js": "_cfg_vite",
+    "vite.config.ts": "_cfg_vite",
+    "vite.config.mjs": "_cfg_vite",
+    "requirements.txt": "_cfg_pip",
+    "requirements-dev.txt": "_cfg_pip",
+    "pipfile": "_cfg_pip",
+    "pipfile.lock": "_cfg_lock",
+    "pyproject.toml": "_lang_python",
+    "poetry.lock": "_cfg_lock",
+    "cargo.toml": "_lang_rust",
+    "cargo.lock": "_cfg_lock",
+    "go.mod": "_lang_go",
+    "go.sum": "_cfg_lock",
+    "gemfile": "_lang_ruby",
+    "gemfile.lock": "_cfg_lock",
+    "composer.json": "_lang_php",
+    "composer.lock": "_cfg_lock",
+    "next.config.mjs": "_fw_nextjs",
+    "nuxt.config.ts": "_fw_vue",
+    "vue.config.js": "_fw_vue",
+    "svelte.config.js": "_lang_svelte",
+    "astro.config.mjs": "_lang_astro",
+    "compose.yml": "_devops_docker",
+    "compose.yaml": "_devops_docker",
+    ".gitmodules": "_vcs_git",
+    ".gitkeep": "_vcs_git",
+    ".npmrc": "_fw_nodejs",
+    ".nvmrc": "_fw_nodejs",
+    ".editorconfig": "_cfg_ini",
+    "changelog.md": "_doc_markdown",
+    ".bashrc": "_lang_shell",
+    ".zshrc": "_lang_shell"
   },
-
   "file": "_file",
   "folder": "_folder",
   "folderExpanded": "_folder_open",
   "rootFolder": "_folder",
-  "rootFolderExpanded": "_folder_open"
+  "rootFolderExpanded": "_folder_open",
+  "languageIds": {
+    "shellscript": "_lang_shell",
+    "python": "_lang_python",
+    "javascript": "_lang_javascript",
+    "typescript": "_lang_typescript",
+    "javascriptreact": "_fw_react",
+    "typescriptreact": "_fw_react",
+    "json": "_cfg_json",
+    "jsonc": "_cfg_json",
+    "yaml": "_cfg_yaml",
+    "markdown": "_doc_markdown",
+    "dockerfile": "_devops_docker",
+    "makefile": "_cfg_makefile",
+    "xml": "_cfg_xml",
+    "sql": "_lang_sql",
+    "html": "_lang_html",
+    "css": "_lang_css",
+    "scss": "_lang_css",
+    "less": "_lang_css",
+    "go": "_lang_go",
+    "rust": "_lang_rust",
+    "java": "_lang_java",
+    "csharp": "_lang_csharp",
+    "cpp": "_lang_cpp",
+    "c": "_lang_c",
+    "php": "_lang_php",
+    "ruby": "_lang_ruby",
+    "swift": "_lang_swift",
+    "kotlin": "_lang_kotlin",
+    "dart": "_lang_dart",
+    "lua": "_lang_lua",
+    "r": "_lang_r",
+    "powershell": "_lang_powershell",
+    "vue": "_fw_vue",
+    "plaintext": "_doc_text",
+    "ignore": "_vcs_git",
+    "ini": "_cfg_ini",
+    "properties": "_cfg_ini"
+  }
 }

@@ -1,4 +1,6 @@
 {
-  "workbench.colorTheme": "Noxora Dark",
-  "workbench.iconTheme": "noxora-icons"
+  "workbench.colorTheme": "Noxora Light",
+  "workbench.iconTheme": "noxora-icons",
+  "editor.fontFamily": "'JetBrains Mono', Menlo, monospace",
+  "editor.fontSize": 14
 }

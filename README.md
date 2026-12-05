@@ -1,17 +1,17 @@
 # Noxora
 
-> Deep black. Copper warmth. Icy precision.
+> Deep black. Crimson fire. Icy precision.
 
 Noxora is a premium, minimalist dark theme for Visual Studio Code, paired
 with a matching file and folder icon theme. It combines deep black
-backgrounds, copper syntax highlighting, and ice-blue accents into a
+backgrounds, Crimson Ice syntax highlighting — crimson, ice blue, lime and gold into a
 cohesive, professional developer environment.
 
 ## Features
 
-- **Noxora Dark** color theme — deep black backgrounds with copper & ice
+- **Noxora Dark** color theme — deep black backgrounds with Crimson Ice
   syntax highlighting.
-- **Noxora Light** color theme — warm paper background with the same copper & ice palette.
+- **Noxora Light** color theme — warm paper background with the Crimson Ice palette.
 - **Noxora Icons** file icon theme — Desert Sand folder icons and native
   language/framework/tool icons.
 

@@ -65,7 +65,7 @@ def test_representative_associations(repo: Paths) -> None:
     assert t["file"] == "file" and t["folder"] == "_folder"
 
 
-def test_unknown_folders_use_desert_sand(repo: Paths) -> None:
+def test_unknown_folders_use_default_folder(repo: Paths) -> None:
     t = json.loads(repo.icon_theme.read_text())
     assert t["iconDefinitions"][t["folder"]]["iconPath"] == "./folders/folder.svg"
     assert "infra" not in t["folderNames"]

@@ -2,6 +2,11 @@
 
 All notable changes to the Noxora extension will be documented in this file.
 
+## [0.1.5] - Unreleased
+
+### Added
+- Screenshots in the README (and therefore the Marketplace listing).
+
 ## [0.1.4] - Unreleased
 
 ### Changed

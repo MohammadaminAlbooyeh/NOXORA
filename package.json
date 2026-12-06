@@ -2,7 +2,7 @@
   "name": "noxora",
   "displayName": "Noxora Theme",
   "description": "A premium deep black theme for Visual Studio Code featuring Crimson Ice syntax highlighting, Ice Blue accents, and authentic Classic Material file and folder icons.",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "publisher": "noxora",
   "license": "MIT",
   "icon": "assets/branding/marketplace-icon.png",

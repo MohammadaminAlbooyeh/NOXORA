@@ -26,7 +26,15 @@ Theme does not need to be installed.
 | Terminal | Copper & Ice ANSI palette |
 | File & folder icons | Original Material Icon Theme, unmodified |
 
-Screenshots: _to be captured from a real VS Code window before release._
+## Screenshots
+
+**Noxora Dark** with Noxora Icons:
+
+![Noxora Dark](https://raw.githubusercontent.com/MohammadaminAlbooyeh/NOXORA/main/assets/screenshots/noxora-dark.png)
+
+**Noxora Icons** also work with light themes:
+
+![Noxora Icons on a light theme](https://raw.githubusercontent.com/MohammadaminAlbooyeh/NOXORA/main/assets/screenshots/noxora-light.png)
 
 ## Installation
 
@@ -35,7 +43,7 @@ From the Marketplace (once published): search for **Noxora**.
 From a package:
 
 ```sh
-code --install-extension dist/noxora-0.1.4.vsix
+code --install-extension dist/noxora-0.1.5.vsix
 ```
 
 Then run **Preferences: Color Theme → Noxora Dark** and

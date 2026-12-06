@@ -1,4 +1,4 @@
-# Noxora
+# Noxora Theme
 
 > Deep black. Crimson energy. Icy precision.
 
@@ -35,7 +35,7 @@ From the Marketplace (once published): search for **Noxora**.
 From a package:
 
 ```sh
-code --install-extension dist/noxora-0.1.3.vsix
+code --install-extension dist/noxora-0.1.4.vsix
 ```
 
 Then run **Preferences: Color Theme → Noxora Dark** and

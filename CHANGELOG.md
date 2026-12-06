@@ -2,6 +2,11 @@
 
 All notable changes to the Noxora extension will be documented in this file.
 
+## [0.1.4] - Unreleased
+
+### Changed
+- Display name is now "Noxora Theme" so the extension is easier to find in the Marketplace.
+
 ## [0.1.3] - Unreleased
 
 ### Added
